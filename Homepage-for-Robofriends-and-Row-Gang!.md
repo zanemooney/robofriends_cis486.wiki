@@ -28,11 +28,15 @@ Mel's Enneagram type is Type 4. Fours are self-aware, sensitive, and reserved. T
 * Basic Desire: To find themselves and their significance (to create an
    identity)
 
+***
+
 Katrina's Enneagram type is Type 9. Nines are accepting, trusting, and stable. They are usually creative, optimistic, and supportive, but can also be too willing to go along with others to keep the peace. They want everything to go smoothly and be without conflict, but they can also tend to be complacent, simplifying problems and minimizing anything upsetting. They typically have problems with inertia and stubbornness. At their Best: indomitable and all-embracing, they are able to bring people together and heal conflicts.
 
 * Basic Fear: Of loss and separation
 
 * Basic Desire: To have inner stability "peace of mind"
+
+***
 
 Zane's Enneagram type is a type 5 wing 6.
 
@@ -56,7 +60,11 @@ Basic Desire
 * Being perceived as cold or aloof
 * Difficulty taking action when uninspired
 
+***
+
 Mark's Enneagram Type is ___.
+
+***
 
 Team Members Communication Tools and Resources:
 RoboFriends will use Discord as a communications medium through a groupchat with all developers being able to upload files, announce important updates, and share links. 
