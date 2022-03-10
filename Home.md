@@ -67,7 +67,9 @@ Mark's Enneagram Type is ___.
 ***
 
 Team Members Communication Tools and Resources:
-RoboFriends will use Discord as a communications medium through a groupchat with all developers being able to upload files, announce important updates, and share links. 
+
+* RoboFriends will use Discord as a communications medium through a groupchat with all developers being able to upload files, announce important updates, and share links. 
 
 Production Schedule :
+
 * All Team Members will be expected to come to scheduled class periods to work on project for the entirety of class period.
