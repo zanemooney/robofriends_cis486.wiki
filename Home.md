@@ -1,7 +1,8 @@
-## Welcome to the Robofriends, an application built for Dr. Cumbie's CIS-486 Spring 2022!
+## Welcome to the Robofriends' Wiki
 
-### Team name:
-Row Gang
+Dr. Cumbie's CIS-486 Spring 2022
+
+As the project grows, more Wikis will be added. Pages will be linked at the top of this home wiki page.
 
 ### Team Showcase:
 
