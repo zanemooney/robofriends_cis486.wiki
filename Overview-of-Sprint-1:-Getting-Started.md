@@ -2,7 +2,7 @@
 
 Link to Sprint #1: [https://github.com/zanemooney/robofriends_cis486/milestone/1?closed=1](https://github.com/zanemooney/robofriends_cis486/milestone/1?closed=1)
 
-Issue #1: Remove Emails from Robo Friends | Front End [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/1)
+**Issue #1: Remove Emails from Robo Friends | Front End** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/1)
 
 Code for after email removal in Card.js
 ```
@@ -14,38 +14,38 @@ Code for after email removal in Card.js
 ***
 
 
-Issue #2 : Removing Emails from Database | Back End [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/2)
+**Issue #2 : Removing Emails from Database | Back End** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/2)
 
 
 
 
 ***
 
-Issue #3 : Change Format to Vertical Scrolling Robot Pictures [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/3)
+**Issue #3 : Change Format to Vertical Scrolling Robot Pictures** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/3)
 
 ***
 
-Issue #4 : Decrement Votes | Back End [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/4)
+**Issue #4 : Decrement Votes | Back End** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/4)
 
 ***
 
-Issue #5: Create Button JS [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/5)
+**Issue #5: Create Button JS** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/5)
 
 ***
 
-Issue #6: Adding Up/Down Voting Assets | Front End [[LINK]](https://github.com/zanemooney/robofriends_cis486/pull/6)
+**Issue #6: Adding Up/Down Voting Assets | Front End** [[LINK]](https://github.com/zanemooney/robofriends_cis486/pull/6)
 
 ***
 
-Issue #7: Alter the DOM ID's [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/7)
+**Issue #7: Alter the DOM ID's** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/7)
 
 ***
 
-Issue #8: Transfer code from Button.js to Card.js [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/8)
+**Issue #8: Transfer code from Button.js to Card.js** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/8)
 
 ***
 
-Issue #9: Moved button from Button.js to Card.js [[LINK]](https://github.com/zanemooney/robofriends_cis486/pull/9)
+**Issue #9: Moved button from Button.js to Card.js** [[LINK]](https://github.com/zanemooney/robofriends_cis486/pull/9)
 
 ## Product status:
 
