@@ -16,8 +16,8 @@ Code for after email removal in Card.js
 
 **Issue #2 : Removing Emails from Database | Back End** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/2)
 
-
-
+- [x] Go to the GUI of serverless database management system and delete the email row. 
+- [x] Remove the emails from the back end.
 
 ***
 
