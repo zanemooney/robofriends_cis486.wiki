@@ -6,7 +6,7 @@ Issue #1:
 
 Our product functionally speaking is 100% complete w/ the requirements set by Sprint 1. We have completed the round-trip of data between front-end and back-end and now are looking forward to starting [Sprint 2: Developing the Final Product](https://github.com/zanemooney/robofriends_cis486/milestone/2).
 
-Team Roles:
+## Team Roles:
 
 Zane Mooney: Project management. Keeping repository/issue cards clean and concise to be readable to any user who journeys into our repo.
 Melody Nolte: Primary front-end developer. Assisted Katrina in any issue cards w/ label "front-end."
