@@ -68,6 +68,8 @@ _What Melody Did_
 
 [Click here for Pull Request](https://github.com/zanemooney/robofriends_cis486/commit/293632cfb1a6917ceddb53b9d3446dfdabc86c27)
 
+Added the following pictures to be our upvote and downvote icons.
+
 ![image](https://user-images.githubusercontent.com/89221221/160007633-82928e3f-ce35-4775-99f0-c4f4ef3aaad7.png)
 ![image](https://user-images.githubusercontent.com/89221221/160007644-b86a5ee1-6ff3-42ce-b22a-c5a578f61ed5.png)
 
