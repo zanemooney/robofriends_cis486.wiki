@@ -5,11 +5,11 @@ Link to Sprint #1: [https://github.com/zanemooney/robofriends_cis486/milestone/1
 Issue #1: Remove Emails from Robo Friends | Front End [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/1)
 
 Code for after email removal in Card.js
-
+``
 <div>
     <h2>{name}</h2>
 </div>
-
+``
 
 ***
 
