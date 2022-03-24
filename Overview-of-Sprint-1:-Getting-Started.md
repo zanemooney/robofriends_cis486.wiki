@@ -76,6 +76,10 @@ _What Melody Did_
 
 **Issue #7: Alter the DOM ID's** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/7)
 
+[Link to Pull Request](https://github.com/zanemooney/robofriends_cis486/commit/7047817e52a8a5c04e7ea1e04fc5471fa77ca7c8)
+
+Mark did a lot of back-end coding here.. the only way to fully understand it is by looking at the pull request.
+
 ***
 
 **Issue #8: Transfer code from Button.js to Card.js** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/8)
