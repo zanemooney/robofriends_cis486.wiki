@@ -8,7 +8,7 @@ Our product functionally speaking is 100% complete w/ the requirements set by Sp
 
 ## Team Roles:
 
-**Zane Mooney: **
+**Zane Mooney:**
 
 Project management. Keeping repository/issue cards clean and concise to be readable to any user who journeys into our repo.
 
@@ -18,12 +18,12 @@ Project management. Keeping repository/issue cards clean and concise to be reada
 Primary front-end developer. Assisted Katrina in any issue cards w/ label "front-end."
 
 
-**Katrina Yates: **
+**Katrina Yates:**
 
 Primary front-end developer. Assisted Melody in any issue cards w/ label "front-end."
 
 
-**Mark Johnson: **
+**Mark Johnson:**
 
 Primary back-end developer. Completed any issue cards w/ label "back-end."
 
