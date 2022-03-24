@@ -14,14 +14,17 @@ Project management. Keeping repository/issue cards clean and concise to be reada
 
 
 Melody Nolte:
+
 Primary front-end developer. Assisted Katrina in any issue cards w/ label "front-end."
 
 
 Katrina Yates: 
+
 Primary front-end developer. Assisted Melody in any issue cards w/ label "front-end."
 
 
 Mark Johnson: 
+
 Primary back-end developer. Completed any issue cards w/ label "back-end."
 
 With a group of four, our roles were selected relatively easily and have been very productive ever since the beginning. Any mistakes or hiccups along the way have been dealt with swiftly with the help of Dr. Cumbie or DuckDuckGo. 
