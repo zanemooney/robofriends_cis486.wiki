@@ -51,6 +51,17 @@ Adding the profiles on each side of robots in App.js:
 
 **Issue #5: Create Button JS** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/5)
 
+_What Melody Did_
+```
+<div id={`${id}`} className='tc bg-light-green dib br3 pa3 ma2 grow bw2 shadow-5'>
+    <img alt="robots" src={` https://robohash.org/set_set1/bgset_any/${id}?size=200x200`} />
+    <div>
+        <h2>{name}</h2>
+         <Button />
+    </div>
+</div>
+```
+
 ***
 
 **Issue #6: Adding Up/Down Voting Assets | Front End** [[LINK]](https://github.com/zanemooney/robofriends_cis486/pull/6)
