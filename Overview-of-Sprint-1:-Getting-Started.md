@@ -45,6 +45,8 @@ Adding the profiles on each side of robots in App.js:
 
 **Issue #4 : Decrement Votes | Back End** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/4)
 
+![Picture of code from Issue #4](https://user-images.githubusercontent.com/89221221/157768078-6bb45702-25e3-44c4-a3cd-10813e02d8b8.png)
+
 ***
 
 **Issue #5: Create Button JS** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/5)
