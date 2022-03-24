@@ -23,6 +23,24 @@ Code for after email removal in Card.js
 
 **Issue #3 : Change Format to Vertical Scrolling Robot Pictures** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/3)
 
+Reformatted the robots in Scroll.js
+```
+<div style={{overflow: "scroll", border: "5px solid black", height: "800px", width: "400px"}}>
+    {props.children}
+</div>
+```
+
+Adding the profiles on each side of robots in App.js:
+```
+<section className="flex justify-around mr2">
+    <GirlDevs />
+    <Scroll>
+        <CardList robots={filteredRobots}/>
+    </Scroll>
+    <BoyDevs />
+</section>
+```
+
 ***
 
 **Issue #4 : Decrement Votes | Back End** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/4)
