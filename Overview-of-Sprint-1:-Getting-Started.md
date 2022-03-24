@@ -1,6 +1,24 @@
 ## Sprint 1 Accomplishments and Updates:
 
-Issue #1: 
+Link to Sprint #1: [https://github.com/zanemooney/robofriends_cis486/milestone/1?closed=1](https://github.com/zanemooney/robofriends_cis486/milestone/1?closed=1)
+
+Issue #1: Remove Emails from Robo Friends | Front End [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/1)
+
+Issue #2 : Removing Emails from Database | Back End 
+
+Issue #3 : Change Format to Vertical Scrolling Robot Pictures
+
+Issue #4 : Decrement Votes | Back End
+
+Issue #5: Create Button JS
+
+Issue #6: Adding Up/Down Voting Assets | Front End
+
+Issue #7: Alter the DOM ID's 
+
+Issue #8: Transfer code from Button.js to Card.js 
+
+Issue #9: Moved button from Button.js to Card.js
 
 ## Product status:
 
