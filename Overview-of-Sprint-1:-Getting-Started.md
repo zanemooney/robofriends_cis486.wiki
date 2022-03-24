@@ -84,9 +84,15 @@ Mark did a lot of back-end coding here.. the only way to fully understand it is 
 
 **Issue #8: Transfer code from Button.js to Card.js** [[LINK]](https://github.com/zanemooney/robofriends_cis486/issues/8)
 
+![image](https://user-images.githubusercontent.com/89221221/160007965-4dbc6f6e-a22c-4ddb-8e8b-8769310b3436.png)
+
+
 ***
 
 **Issue #9: Moved button from Button.js to Card.js** [[LINK]](https://github.com/zanemooney/robofriends_cis486/pull/9)
+
+
+[https://github.com/zanemooney/robofriends_cis486/pull/9](https://github.com/zanemooney/robofriends_cis486/pull/9)
 
 ## Product status:
 
