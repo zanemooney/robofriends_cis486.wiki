@@ -22,3 +22,26 @@ explain the functionality --Melody
 
 user story script. how would a real robofan use this? --Melody
 
+SPRINT 3 (dont focus on whats not done)
+
+How does the data flow throughout our app? --Mark
+
+Does this bring us closer to our goal from the user story?
+
+# UNDER THE HOOD
+
+How does our functionality work? (flow of code)
+
+Go through the specific code
+
+When user clicks here this is what the api does, this is how data flows etc
+
+# REPO
+
+story cards, project board, wiki, discord
+
+where could we go if we went into SPRINT 3?
+
+# THINGS WE LEARNED/ THE UNEXPECTED
+
+heroku went down, 15 minute load times, whatever here lol
