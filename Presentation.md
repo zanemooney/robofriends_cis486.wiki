@@ -10,3 +10,10 @@
 **I want..** to vote on my favorite robots.
 
 **So That..** my favorite robot will not be destroyed.
+
+#APP
+
+* status of the prototype
+* overview/background: what is it deployed on, where is the source code?
+* explain the functionality --Melody
+* user story script. how would a real robofan use this? --Melody
