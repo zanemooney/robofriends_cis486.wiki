@@ -1,6 +1,6 @@
 ## INTRODUCTION
-* name, year, major
-* WE ARE ROW GANG TM
+name, year, major 
+WE ARE ROW GANG TM --ALL
 
 ## WELCOME TO THE NEW AND IMPROVED ROBOFRIENDS
 
