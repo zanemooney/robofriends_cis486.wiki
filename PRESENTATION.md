@@ -14,7 +14,10 @@ WE ARE ROW GANG TM --ALL
 
 # APP
 
-### status of the prototype
-### overview/background: what is it deployed on, where is the source code?
-### explain the functionality --Melody
-### user story script. how would a real robofan use this? --Melody
+status of the prototype
+
+overview/background: what is it deployed on, where is the source code?
+
+explain the functionality --Melody
+
+user story script. how would a real robofan use this? --Melody
