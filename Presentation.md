@@ -1,9 +1,9 @@
-[INTRODUCTION]
+###[INTRODUCTION]
 * name, year, major
 
-# WELCOME TO THE NEW AND IMPROVED ROBOFRIENDS
+### WELCOME TO THE NEW AND IMPROVED ROBOFRIENDS
 
-### _User Story Card_
+### User Story Card
 
 **As a..** Robofriend fan
 
