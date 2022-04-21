@@ -1,6 +1,6 @@
 # INTRODUCTION 
 
-WE ARE ROW GANG ™️  --ALL
+WE ARE ROW GANG ™️ 
 
 name, year, major 
 
