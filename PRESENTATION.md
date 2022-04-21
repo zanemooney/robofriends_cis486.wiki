@@ -29,7 +29,7 @@ How does the data flow throughout our app? --Mark
 
 Does this bring us closer to our goal from the user story?
 
-# UNDER THE HOOD
+# UNDER THE HOOD 👇🏻 
 
 How does our functionality work? (flow of code)
 
@@ -37,7 +37,7 @@ Go through the specific code
 
 When user clicks here this is what the api does, this is how data flows etc
 
-# REPO
+# REPO 📝 
 
 story cards, project board, wiki, discord
 
