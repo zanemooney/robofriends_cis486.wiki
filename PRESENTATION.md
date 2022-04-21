@@ -1,7 +1,8 @@
-# INTRODUCTION
-name, year, major 
+# INTRODUCTION 
 
-WE ARE ROW GANG TM --ALL
+WE ARE ROW GANG ™️  --ALL
+
+name, year, major 
 
 # 🤖 WELCOME TO THE NEW AND IMPROVED ROBOFRIENDS 
 
