@@ -63,7 +63,11 @@ Basic Desire
 
 ***
 
-Mark's Enneagram Type is ___.
+Mark's Enneagram Type is type 6. Sixes are defined by their desire for safety and security. They seek to anticipate and avoid risk, and to ally themselves with trustworthy authority figures and institutions. Sixes are alert and vigilant, always thinking several steps ahead to anticipate and prepare for what could go wrong.
+
+
+* Basic Fear: Of being without support and guidance
+* Basic Desire: To have security and support
 
 ***
 
