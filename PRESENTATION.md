@@ -4,6 +4,7 @@
 
 * name, year, major 
 
+![robogang](https://robohash.org/melody)
 # 🤖 WELCOME TO THE NEW AND IMPROVED ROBOFRIENDS 
 
 ### User Story Card
