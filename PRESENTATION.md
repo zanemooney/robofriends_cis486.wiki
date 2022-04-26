@@ -63,6 +63,8 @@ ROBOT PICTURES [Robot Link](https://robohash.org) **--Katrina**
 
 
 VOTES **--Mark**
+<a href="https://github.com/zanemooney/robofriends_cis486/blob/main/src/Card.js">Card.js</a>
+<a href="https://github.com/zanemooney/robofriends_cis486/blob/main/src/App.js">App.js</a>
 
 
 # REPO 📝 
