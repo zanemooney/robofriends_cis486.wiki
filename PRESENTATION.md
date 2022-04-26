@@ -46,6 +46,7 @@
 
 * story cards, project board, wiki, discord
 ![barney](https://cdn130.picsart.com/299906544133211.png)
+logo we used for the discord chat!
 
 * where could we go if we went into SPRINT 3?
 
