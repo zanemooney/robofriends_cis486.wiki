@@ -23,6 +23,11 @@
 * explain the functionality --Melody
 
 * user story script. how would a real robofan use this? --Melody
+>As a.. Robofriend fan
+
+>I want.. to vote on my favorite robots.
+
+>So That.. my favorite robot will not be destroyed.
 
 * SPRINT 3 (dont focus on whats not done)
 
