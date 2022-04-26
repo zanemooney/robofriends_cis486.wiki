@@ -20,6 +20,8 @@ $: heroku git:clone -a [project name from Heroku]
 
 ### Step 3: Replace .Git file (hidden) from Heroku's Repository to Github's Repository file.
 
+This step is manually done using the file explorer.
+
 ### Step 4: Push & Merge files to Heroku's repo
 ```
 $ git add .
