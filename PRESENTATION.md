@@ -34,33 +34,35 @@
 
 * SPRINT 3 (dont focus on whats not done)
 
-* How does the data flow throughout our app? --Mark
+* How does the data flow throughout our app? **--Mark**
 
 * Does this bring us closer to our goal from the user story?
 
 # UNDER THE HOOD 👇🏻 
 
-* How does our functionality work? (flow of code) --Katrina
+* How does our functionality work? (flow of code) **--Katrina**
 
-* Go through the specific code --Katrina
+* Go through the specific code **--Katrina**
 
-* When user clicks here this is what the api does, this is how data flows etc --Katrina/Mark
+* When user clicks here this is what the api does, this is how data flows etc **--Katrina/Mark**
 
-NAMES
+
+NAMES **--Katrina**
 > Uses fetch to access an JSON file through a URL (App.js)
 <img width="446" alt="Screen Shot 2022-04-25 at 10 17 00 PM" src="https://user-images.githubusercontent.com/55498867/165213402-d08fb411-2ad0-4aae-b133-29610c5ee636.png">
 <img width="1108" alt="Screen Shot 2022-04-25 at 10 17 38 PM" src="https://user-images.githubusercontent.com/55498867/165213414-5d899e8f-58ad-4d2e-8bcf-35bfc4f410ca.png">
+
 > Maps through the JSON file to utilize multiple names. (CardList.js)
 <img width="404" alt="Screen Shot 2022-04-25 at 10 22 12 PM" src="https://user-images.githubusercontent.com/55498867/165214137-c3fb305c-a40d-4b1b-9277-c21a7229b2db.png">
 
 
-ROBOT PICTURES
+ROBOT PICTURES [Robot Link](https://robohash.org) **--Katrina**
 > Uses an https request to access a robot api. (Card.js)
 <img width="846" alt="Screen Shot 2022-04-25 at 10 20 49 PM" src="https://user-images.githubusercontent.com/55498867/165213973-677eecb8-e331-4929-9bf8-5b6860629920.png">
 <img width="1081" alt="Screen Shot 2022-04-25 at 10 25 40 PM" src="https://user-images.githubusercontent.com/55498867/165214238-dedbe08d-f59e-44cb-875d-23d9eaa7f9da.png">
-> [Robot API](https://robohash.org)
 
-VOTES
+
+VOTES **--Mark**
 
 
 # REPO 📝 
