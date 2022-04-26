@@ -22,6 +22,7 @@
 * overview/background: what is it deployed on, where is the source code?
 
 * explain the functionality **--Melody**
+* > robofriends is built to put friends to the test, which robo will rise to the top and which will fall?
 
 * user story script. how would a real robofan use this? **--Melody**
 * >As a.. Robofriend fan
