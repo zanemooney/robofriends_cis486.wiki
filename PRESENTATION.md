@@ -74,14 +74,14 @@ VOTES **--Mark**
 logo we used for the discord chat!
 
 * where could we go if we went into SPRINT 3?
-> clean up the code
-> add user logins
-> sort robots based on who has the most votes
+> clean up the code <br>
+> add user logins <br>
+> sort robots based on who has the most votes <br>
 
 # THINGS WE LEARNED/ THE UNEXPECTED --Mark
 
 * heroku went down, 15 minute load times, whatever here lol
 * few other ideas
-> there are so many ways to do the same thing (fetch vs axios)
-> the basics of react
-> How to use multiple APIs all at once
+> there are so many ways to do the same thing (fetch vs axios)<br>
+> the basics of react <br>
+> How to use multiple APIs all at once <br>
