@@ -20,9 +20,9 @@
 
 * overview/background: what is it deployed on, where is the source code?
 
-* explain the functionality --Melody
+* explain the functionality **--Melody**
 
-* user story script. how would a real robofan use this? --Melody
+* user story script. how would a real robofan use this? **--Melody**
 * >As a.. Robofriend fan
 * >I want.. to vote on my favorite robots.
 * >So That.. my favorite robot will not be destroyed.
