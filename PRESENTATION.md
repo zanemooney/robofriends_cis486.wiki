@@ -40,11 +40,11 @@
 
 # UNDER THE HOOD 👇🏻 
 
-* How does our functionality work? (flow of code)
+* How does our functionality work? (flow of code) --Katrina
 
-* Go through the specific code
+* Go through the specific code --Katrina
 
-* When user clicks here this is what the api does, this is how data flows etc
+* When user clicks here this is what the api does, this is how data flows etc --Katrina/Mark
 
 # REPO 📝 
 
