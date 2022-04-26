@@ -34,7 +34,7 @@
 
 * SPRINT 3 (dont focus on whats not done)
 
-* How does the data flow throughout our app? **--Mark**
+* How does the data flow throughout our app?
 
 * Does this bring us closer to our goal from the user story?
 
